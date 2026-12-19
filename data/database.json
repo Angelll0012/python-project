@@ -1,0 +1,60 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "name": "angel",
+            "email": "angel@gmail.com",
+            "projects": [
+                1
+            ]
+        },
+        {
+            "user_id": 2,
+            "name": "claire",
+            "email": "none",
+            "projects": [
+                2
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "project_id": 1,
+            "title": "code",
+            "user_id": 1,
+            "description": "",
+            "due_date": "",
+            "tasks": [
+                1
+            ]
+        },
+        {
+            "project_id": 2,
+            "title": "do assign",
+            "user_id": 2,
+            "description": "none",
+            "due_date": "by leo jioni",
+            "tasks": [
+                2
+            ]
+        }
+    ],
+    "tasks": [
+        {
+            "task_id": 1,
+            "title": "do jsx",
+            "project_id": 1,
+            "status": "Pending",
+            "contributors": []
+        },
+        {
+            "task_id": 2,
+            "title": "read about inheritance",
+            "project_id": 2,
+            "status": "Pending",
+            "contributors": [
+                1
+            ]
+        }
+    ]
+}
